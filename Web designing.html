@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sushil Kumar</title>
+  <link rel="stylesheet" href="style5.css">
+  <style>
+    /* Basic styling - change as desired */
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 0 1rem;
+      max-width: 1000px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    header, nav, main, footer {
+      padding: 1rem 0;
+    }
+    header h1 {
+      margin: 0.25rem 0 0.25rem 0;
+      font-size: 2rem;
+    }
+    nav a {
+      margin-right: 0.8rem;
+      text-decoration: none;
+    }
+    hr {
+      border: none;
+      border-top: 2px solid #ccc;
+      margin: 1rem 0;
+    }
+    .hero {
+      display: flex;
+      gap: 1rem;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .card {
+      border: 1px solid #ddd;
+      padding: 0.75rem;
+      border-radius: 8px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+      background: #fff;
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 6px;
+    }
+    figure {
+      margin: 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 0.5rem;
+    }
+    table th, table td {
+      border: 1px solid #bbb;
+      padding: 0.5rem;
+      text-align: left;
+    }
+    .small {
+      font-size: 0.9rem;
+      color: #555;
+    }
+    footer {
+      margin-top: 2rem;
+      border-top: 1px dashed #ccc;
+      padding-top: 1rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- comment: Header + nav section -->
+  <header>
+    <h1>WanderMore Travel</h1>
+    <p class="small">Design a Simple Travel Website using HTML - Demo assignment</p>
+
+    <!-- Navigation with internal jump, refresh, and external link -->
+    <nav>
+      <!-- Jump link to contact section (internal link) -->
+      <a href="#contact">Contact Us (jump)</a>
+
+      <!-- External link that opens in a new tab -->
+      <a href="https://www.lonelyplanet.com" target="_blank" rel="noopener noreferrer">Travel Resources (external)</a>
+
+      <!-- Link that refreshes the page (returns to homepage / reload) -->
+      <a href="#" onclick="location.reload(); return false;">Refresh / Home</a>
+    </nav>
+  </header>
+
+  <hr />
+
+  <!-- comment: Main hero area with headings and formatted paragraphs -->
+  <main>
+    <!-- Proper HTML5 headings for different sections -->
+    <section id="intro" class="card">
+      <h2>Explore the World</h2>
+
+      <!-- Paragraphs showing bold, italic, underline, strike -->
+      <p>
+        <strong>WanderMore</strong> helps you find inspiring places to visit. 
+        <em>Plan smart</em> and travel safely. <u>Book early</u> to get the best prices.
+      </p>
+
+      <p>
+        If a deal is expired we will mark it as <s>no longer available</s> — check back for new offers.
+      </p>
+
+      <hr />
+      <p class="small">Use headings, formatting, and horizontal rules to separate content.</p>
+    </section>
+
+    <!-- comment: Images section (at least two images) -->
+    <section id="gallery" class="card" style="margin-top:1rem;">
+      <h2>Travel Highlights</h2>
+      <div class="hero">
+        <figure style="max-width:48%;">
+          <!-- Image 1: travel destination -->
+          <img src="https://static.vecteezy.com/system/resources/thumbnails/012/400/885/small_2x/tropical-sunset-beach-and-sky-background-as-exotic-summer-landscape-with-beach-swing-or-hammock-and-white-sand-and-calm-sea-beach-banner-paradise-island-beach-vacation-or-summer-holiday-destination-photo.jpg" alt="Beach destination example" height ="50" width="50">
+          <figcaption>Destination: Sunny Beach Resort</figcaption>
+        </figure>
+
+        <figure style="max-width:48%;">
+          <!-- Image 2: travel activity -->
+          <img src="https://www.shoreexcursionsgroup.com/img/tour/CANASTEWSNORK-2.jpg" alt="Snorkeling activity" >
+          <figcaption>Activity: Snorkeling Adventure</figcaption>
+        </figure>
+      </div>
+      <br />
+      
+    </section>
+
+    <hr />
+
+    <!-- comment: Lists demo (ordered, unordered, definition) -->
+    <section id="lists" class="card" style="margin-top:1rem;">
+      <h2>Lists</h2>
+
+      <!-- Ordered list: Top 5 Travel Destinations -->
+      <h3>Top 5 Travel Destinations (Ordered)</h3>
+      <ol>
+        <li>Paris, France</li>
+        <li>Kyoto, Japan</li>
+        <li>Bali, Indonesia</li>
+        <li>New Zealand (South Island)</li>
+        <li>Banff, Canada</li>
+      </ol>
+
+      <!-- Unordered list: Travel Essentials to Pack -->
+      <h3>Travel Essentials to Pack (Unordered)</h3>
+      <ul>
+        <li>Passport / ID</li>
+        <li>Travel Insurance</li>
+        <li>Comfortable walking shoes</li>
+        <li>Portable charger</li>
+        <li>Weather-appropriate clothing</li>
+      </ul>
+
+      <!-- Definition list: three travel-related terms -->
+      <h3>Define three travel-related terms (Definition List)</h3>
+      <dl>
+        <dt>Itinerary</dt>
+        <dd>A planned route or journey including dates and activities.</dd>
+
+        <dt>Layover</dt>
+        <dd>A short stop between flights at an intermediate airport.</dd>
+
+        <dt>Visa</dt>
+        <dd>An official endorsement permitting entry into a foreign country for a specified purpose.</dd>
+      </dl>
+    </section>
+
+    <hr />
+
+    <!-- comment: Table with at least 4 rows and 3 columns to display travel packages -->
+    <section id="packages" class="card" style="margin-top:1rem;">
+      <h2>Travel Packages</h2>
+      <p class="small">Table shows Destination | Price | Duration</p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Destination</th>
+            <th>Price (USD)</th>
+            <th>Duration</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Paris Romantic Getaway</td>
+            <td>$1,199</td>
+            <td>5 days</td>
+          </tr>
+          <tr>
+            <td>Bali Beach Retreat</td>
+            <td>$899</td>
+            <td>7 days</td>
+          </tr>
+          <tr>
+            <td>New Zealand Adventure</td>
+            <td>$2,499</td>
+            <td>10 days</td>
+          </tr>
+          <tr>
+            <td>Canadian Rockies Explorer</td>
+            <td>$1,599</td>
+            <td>6 days</td>
+          </tr>
+          <!-- Add more rows as needed -->
+        </tbody>
+      </table>
+    </section>
+
+    <hr />
+
+    <!-- comment: Contact section used by the jump link above -->
+    <section id="contact" class="card" style="margin-top:1rem;">
+      <h2>Contact Us</h2>
+      <p>If you have questions, email us at <a href="mailto:hello@wandermore.example">hello@wandermore.example</a> or fill the form below.</p>
+
+      <!-- Simple contact form (non-functional; demonstration only) -->
+      <form action="#" method="get" onsubmit="alert('This is a demo form.'); return false;">
+        <label>
+          Name:<br />
+          <input type="text" name="name" required style="width:100%; max-width:400px;">
+        </label>
+        <br /><br />
+        <label>
+          Message:<br />
+          <textarea name="message" rows="4" style="width:100%; max-width:400px;"></textarea>
+        </label>
+        <br /><br />
+        <button type="submit">Send</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- comment: Footer section with additional links and copyright -->
+  <footer>
+    <p class="small">&copy; <span id="year"></span> WanderMore Travel. All rights reserved.</p>
+    <p class="small">Homepage shortcut: <a href="#intro">Return to top</a></p>
+  </footer>
+
+  <script>
+    // small script to populate the current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
